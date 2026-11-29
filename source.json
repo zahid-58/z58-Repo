@@ -95,13 +95,22 @@
       "bundleIdentifier": "com.zahid.AI-Fitness-Coach",
       "developerName": "Zahid",
       "localizedDescription": "Plane dein Training, erfasse Mahlzeiten und verfolge deinen Fortschritt.",
-      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/ai-fitness-coach-v1.0/AI-Fitness-Coach-AppIcon.png",
-      "version": "1.0",
-      "buildVersion": "1",
-      "versionDate": "2026-11-22T01:37:51Z",
-      "size": 18525575,
-      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/ai-fitness-coach-v1.0/AI-Fitness-Coach.ipa",
+      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/ai-fitness-coach-v1.0.1/AI-Fitness-Coach-AppIcon.png",
+      "version": "1.0.1",
+      "buildVersion": "2",
+      "versionDate": "2026-11-29T17:00:32Z",
+      "size": 9586645,
+      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/ai-fitness-coach-v1.0.1/AI-Fitness-Coach.ipa",
       "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "2",
+          "size": 9586645,
+          "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/ai-fitness-coach-v1.0.1/AI-Fitness-Coach.ipa",
+          "minOSVersion": "18.5",
+          "sha256": "ea619dd16233522df95c4b9f481430d2dc65f945aec5594e3cf631a410110e99",
+          "date": "2026-11-29T17:00:32Z"
+        },
         {
           "version": "1.0",
           "buildVersion": "1",
