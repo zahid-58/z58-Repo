@@ -8,9 +8,17 @@
       "name": "TiviOS",
       "bundleIdentifier": "com.zahid.TiviOS",
       "developerName": "Zahid",
-      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/v1.5.2/AppIcon.png",
+      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/v1.5.3/AppIcon.png",
       "localizedDescription": "Die iPhone-Version von TiviMac.",
       "versions": [
+        {
+          "version": "1.5.3",
+          "buildVersion": "15",
+          "date": "2026-11-29T17:08:28Z",
+          "size": 21968730,
+          "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v1.5.3/TiviOS.ipa",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.5.2",
           "buildVersion": "14",
@@ -84,11 +92,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.5.2",
-      "versionDate": "2026-11-29T16:48:54Z",
-      "size": 21966894,
-      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v1.5.2/TiviOS.ipa",
-      "buildVersion": "14"
+      "version": "1.5.3",
+      "versionDate": "2026-11-29T17:08:28Z",
+      "size": 21968730,
+      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v1.5.3/TiviOS.ipa",
+      "buildVersion": "15"
     },
     {
       "name": "AI Fitness Coach",
