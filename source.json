@@ -8,9 +8,18 @@
       "name": "TiviOS",
       "bundleIdentifier": "com.zahid.TiviOS",
       "developerName": "Zahid",
-      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/v1.10.0/AppIcon.png",
+      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/v1.11.0/AppIcon.png",
       "localizedDescription": "Die iPhone-Version von TiviMac.",
       "versions": [
+        {
+          "version": "1.11.0",
+          "buildVersion": "25",
+          "date": "2026-12-10T23:21:53Z",
+          "size": 23042151,
+          "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v1.11.0/TiviOS.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "- Wähle dein Genre direkt neben „Filme“ oder „Serien“.\n- Unter „Entdecken“ findest du den Filmtipp des Tages und persönliche Empfehlungen aus deiner Mediathek.\n- In den Seriendetails kannst du eine Folge fortsetzen oder die nächste starten.\n- Gibt es nichts fortzusetzen, zeigt „Jetzt im TV“ eine laufende Sendung deiner Lieblingssender, sofern Programmdaten vorliegen."
+        },
         {
           "version": "1.10.0",
           "buildVersion": "24",
@@ -165,12 +174,12 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.10.0",
-      "versionDate": "2026-12-10T02:32:41Z",
-      "size": 22751885,
-      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v1.10.0/TiviOS.ipa",
-      "buildVersion": "24",
-      "versionDescription": "- Filme und Serien haben eigene Ranglisten mit großen Platznummern. Favoriten, Merkliste und Verlauf sind auf der Startseite leichter zu finden.\n- Live-TV lässt mehr Platz für Sender und Programm. Die Suche öffnest du über die Lupe.\n- Film- und Seriencover stehen jetzt auch bei unterschiedlich langen Titeln auf gleicher Höhe."
+      "version": "1.11.0",
+      "versionDate": "2026-12-10T23:21:53Z",
+      "size": 23042151,
+      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v1.11.0/TiviOS.ipa",
+      "buildVersion": "25",
+      "versionDescription": "- Wähle dein Genre direkt neben „Filme“ oder „Serien“.\n- Unter „Entdecken“ findest du den Filmtipp des Tages und persönliche Empfehlungen aus deiner Mediathek.\n- In den Seriendetails kannst du eine Folge fortsetzen oder die nächste starten.\n- Gibt es nichts fortzusetzen, zeigt „Jetzt im TV“ eine laufende Sendung deiner Lieblingssender, sofern Programmdaten vorliegen."
     },
     {
       "name": "AI Fitness Coach",
