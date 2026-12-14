@@ -8,9 +8,18 @@
       "name": "TiviOS",
       "bundleIdentifier": "com.zahid.TiviOS",
       "developerName": "Zahid",
-      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/v1.12.0/AppIcon.png",
+      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.0/AppIcon.png",
       "localizedDescription": "Die iPhone-Version von TiviMac.",
       "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "27",
+          "date": "2026-12-14T14:01:39Z",
+          "size": 23960133,
+          "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.0/TiviOS.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "- Unter „Startseite anpassen“ kannst du Reihen verschieben, ausblenden und das große Titelbild abschalten.\n- „TV für dich“ findet passende Sendungen und Spiele. Trage dafür unter „TV-Interessen“ zum Beispiel deinen Lieblingsverein ein.\n- Mit der Glocke kannst du dich erinnern lassen, etwa 10 Minuten vor Sendungsbeginn.\n- „Deine Sammlungen“ bringt Filme und Serien zusammen, die zu deinen Lieblingsgenres passen."
+        },
         {
           "version": "1.12.0",
           "buildVersion": "26",
@@ -183,12 +192,12 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.12.0",
-      "versionDate": "2026-12-13T21:10:57Z",
-      "size": 23715108,
-      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v1.12.0/TiviOS.ipa",
-      "buildVersion": "26",
-      "versionDescription": "- Die Startseite passt sich deinen Sehgewohnheiten an. „Weiterschauen“ zeigt die nächste Folge und markiert neue Episoden.\n- Mit „Gefällt mir“ und „Nichts für mich“ passt du deine Film- und Serienempfehlungen an.\n- Die Suche verzeiht kleine Tippfehler. Bei mehreren Fassungen kannst du Sprache und Bildqualität auswählen.\n- Im Live-TV suchst du direkt im Player und wechselst per Wisch den Sender.\n- Bild-in-Bild merkt sich deinen Tipp beim Laden. Fällt ein Sender aus, sucht der Player einen Ersatzstream."
+      "version": "2.0",
+      "versionDate": "2026-12-14T14:01:39Z",
+      "size": 23960133,
+      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.0/TiviOS.ipa",
+      "buildVersion": "27",
+      "versionDescription": "- Unter „Startseite anpassen“ kannst du Reihen verschieben, ausblenden und das große Titelbild abschalten.\n- „TV für dich“ findet passende Sendungen und Spiele. Trage dafür unter „TV-Interessen“ zum Beispiel deinen Lieblingsverein ein.\n- Mit der Glocke kannst du dich erinnern lassen, etwa 10 Minuten vor Sendungsbeginn.\n- „Deine Sammlungen“ bringt Filme und Serien zusammen, die zu deinen Lieblingsgenres passen."
     },
     {
       "name": "AI Fitness Coach",
