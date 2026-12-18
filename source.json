@@ -8,9 +8,18 @@
       "name": "TiviOS",
       "bundleIdentifier": "com.zahid.TiviOS",
       "developerName": "Zahid",
-      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.0/AppIcon.png",
+      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.1/AppIcon.png",
       "localizedDescription": "Die iPhone-Version von TiviMac.",
       "versions": [
+        {
+          "version": "2.1",
+          "buildVersion": "28",
+          "date": "2026-12-18T00:34:49Z",
+          "size": 24125645,
+          "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.1/TiviOS.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "- Die Startseite ist kompakter. Ein sanfter Schimmer zeigt, wo noch Inhalte laden.\n- Favoriten, „Für später“ und Verlauf stehen in einer Zeile. Bei „Weiterschauen“ siehst du die Restzeit.\n- Unter „Live TV“ wechselst du zwischen „Für dich“ und „Jetzt im TV“.\n- Der Programmführer ordnet Sendungen zuverlässiger zu. Der grüne Bildrand bei manchen Sendern wurde behoben."
+        },
         {
           "version": "2.0",
           "buildVersion": "27",
@@ -192,12 +201,12 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.0",
-      "versionDate": "2026-12-14T14:01:39Z",
-      "size": 23960133,
-      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.0/TiviOS.ipa",
-      "buildVersion": "27",
-      "versionDescription": "- Unter „Startseite anpassen“ kannst du Reihen verschieben, ausblenden und das große Titelbild abschalten.\n- „TV für dich“ findet passende Sendungen und Spiele. Trage dafür unter „TV-Interessen“ zum Beispiel deinen Lieblingsverein ein.\n- Mit der Glocke kannst du dich erinnern lassen, etwa 10 Minuten vor Sendungsbeginn.\n- „Deine Sammlungen“ bringt Filme und Serien zusammen, die zu deinen Lieblingsgenres passen."
+      "version": "2.1",
+      "versionDate": "2026-12-18T00:34:49Z",
+      "size": 24125645,
+      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.1/TiviOS.ipa",
+      "buildVersion": "28",
+      "versionDescription": "- Die Startseite ist kompakter. Ein sanfter Schimmer zeigt, wo noch Inhalte laden.\n- Favoriten, „Für später“ und Verlauf stehen in einer Zeile. Bei „Weiterschauen“ siehst du die Restzeit.\n- Unter „Live TV“ wechselst du zwischen „Für dich“ und „Jetzt im TV“.\n- Der Programmführer ordnet Sendungen zuverlässiger zu. Der grüne Bildrand bei manchen Sendern wurde behoben."
     },
     {
       "name": "AI Fitness Coach",
