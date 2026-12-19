@@ -8,9 +8,18 @@
       "name": "TiviOS",
       "bundleIdentifier": "com.zahid.TiviOS",
       "developerName": "Zahid",
-      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.1/AppIcon.png",
+      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.2/AppIcon.png",
       "localizedDescription": "Die iPhone-Version von TiviMac.",
       "versions": [
+        {
+          "version": "2.2",
+          "buildVersion": "29",
+          "date": "2026-12-19T02:48:23Z",
+          "size": 24367675,
+          "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.2/TiviOS.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "- Bei „Weiterschauen“ holst du einen Titel per Tipp ins große Bild. Die kleine Play-Taste startet ihn sofort.\n- Sanfte Übergänge, passende Hintergrundfarben und dezente Ladeeffekte machen die App übersichtlicher. Haptisches Feedback lässt sich abschalten.\n- Beim Senderwechsel siehst du schon während des Wischens, was auf dem nächsten Sender läuft.\n- Doppeltippen spult links zurück und rechts vor. Die Spulweite ist einstellbar. Ziehst du die Zeitleiste, spulst du ab der aktuellen Position."
+        },
         {
           "version": "2.1",
           "buildVersion": "28",
@@ -201,12 +210,12 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.1",
-      "versionDate": "2026-12-18T00:34:49Z",
-      "size": 24125645,
-      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.1/TiviOS.ipa",
-      "buildVersion": "28",
-      "versionDescription": "- Die Startseite ist kompakter. Ein sanfter Schimmer zeigt, wo noch Inhalte laden.\n- Favoriten, „Für später“ und Verlauf stehen in einer Zeile. Bei „Weiterschauen“ siehst du die Restzeit.\n- Unter „Live TV“ wechselst du zwischen „Für dich“ und „Jetzt im TV“.\n- Der Programmführer ordnet Sendungen zuverlässiger zu. Der grüne Bildrand bei manchen Sendern wurde behoben."
+      "version": "2.2",
+      "versionDate": "2026-12-19T02:48:23Z",
+      "size": 24367675,
+      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.2/TiviOS.ipa",
+      "buildVersion": "29",
+      "versionDescription": "- Bei „Weiterschauen“ holst du einen Titel per Tipp ins große Bild. Die kleine Play-Taste startet ihn sofort.\n- Sanfte Übergänge, passende Hintergrundfarben und dezente Ladeeffekte machen die App übersichtlicher. Haptisches Feedback lässt sich abschalten.\n- Beim Senderwechsel siehst du schon während des Wischens, was auf dem nächsten Sender läuft.\n- Doppeltippen spult links zurück und rechts vor. Die Spulweite ist einstellbar. Ziehst du die Zeitleiste, spulst du ab der aktuellen Position."
     },
     {
       "name": "AI Fitness Coach",
