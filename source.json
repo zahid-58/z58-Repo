@@ -8,9 +8,18 @@
       "name": "TiviOS",
       "bundleIdentifier": "com.zahid.TiviOS",
       "developerName": "Zahid",
-      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.2/AppIcon.png",
+      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.3/AppIcon.png",
       "localizedDescription": "Die iPhone-Version von TiviMac.",
       "versions": [
+        {
+          "version": "2.3",
+          "buildVersion": "30",
+          "date": "2026-12-20T02:44:57Z",
+          "size": 24544797,
+          "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.3/TiviOS.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "- Der Kinomodus hat jetzt wärmere Schwarztöne, dezente Goldakzente und sanfte Farbverläufe passend zum Cover.\n- Im Player blenden sich die Tasten sanft aus, bei Pause nach fünf Sekunden. Der grüne Streifen am Bildrand wurde behoben.\n- Der TV-Guide prüft aktuelle Sendungen häufiger und wechselt den Titel zum geplanten Sendungsbeginn.\n- Änderungen an Favoriten, Merkliste und Erinnerungen kannst du direkt rückgängig machen.\n- Am Folgenende siehst du die nächste Episode mit Vorschau. Auch Titel ohne Cover haben jetzt ein eigenes Bild."
+        },
         {
           "version": "2.2",
           "buildVersion": "29",
@@ -210,12 +219,12 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.2",
-      "versionDate": "2026-12-19T02:48:23Z",
-      "size": 24367675,
-      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.2/TiviOS.ipa",
-      "buildVersion": "29",
-      "versionDescription": "- Bei „Weiterschauen“ holst du einen Titel per Tipp ins große Bild. Die kleine Play-Taste startet ihn sofort.\n- Sanfte Übergänge, passende Hintergrundfarben und dezente Ladeeffekte machen die App übersichtlicher. Haptisches Feedback lässt sich abschalten.\n- Beim Senderwechsel siehst du schon während des Wischens, was auf dem nächsten Sender läuft.\n- Doppeltippen spult links zurück und rechts vor. Die Spulweite ist einstellbar. Ziehst du die Zeitleiste, spulst du ab der aktuellen Position."
+      "version": "2.3",
+      "versionDate": "2026-12-20T02:44:57Z",
+      "size": 24544797,
+      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.3/TiviOS.ipa",
+      "buildVersion": "30",
+      "versionDescription": "- Der Kinomodus hat jetzt wärmere Schwarztöne, dezente Goldakzente und sanfte Farbverläufe passend zum Cover.\n- Im Player blenden sich die Tasten sanft aus, bei Pause nach fünf Sekunden. Der grüne Streifen am Bildrand wurde behoben.\n- Der TV-Guide prüft aktuelle Sendungen häufiger und wechselt den Titel zum geplanten Sendungsbeginn.\n- Änderungen an Favoriten, Merkliste und Erinnerungen kannst du direkt rückgängig machen.\n- Am Folgenende siehst du die nächste Episode mit Vorschau. Auch Titel ohne Cover haben jetzt ein eigenes Bild."
     },
     {
       "name": "AI Fitness Coach",
