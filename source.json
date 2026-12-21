@@ -8,9 +8,18 @@
       "name": "TiviOS",
       "bundleIdentifier": "com.zahid.TiviOS",
       "developerName": "Zahid",
-      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.3/AppIcon.png",
+      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.4/AppIcon.png",
       "localizedDescription": "Die iPhone-Version von TiviMac.",
       "versions": [
+        {
+          "version": "2.4",
+          "buildVersion": "31",
+          "date": "2026-12-21T01:49:01Z",
+          "size": 24639704,
+          "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.4/TiviOS.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "- „TV für dich“ findest du jetzt nur noch auf der Startseite. So bleibt Live TV übersichtlicher.\n- Mit „Jetzt“ springst du im TV-Programm zur laufenden Sendung und siehst ihren Fortschritt.\n- Der Player speichert deine Position im Hintergrund.\n- Die Online-Suche nach fehlenden Covern lässt sich unter „Speicher & Verlauf“ ausschalten.\n- Mit VoiceOver oder Schaltersteuerung hast du 30 Sekunden, um den nächsten Folgenstart abzubrechen.\n- HTTP-Anbieter bleiben nutzbar. Neue oder geänderte HTTP-Zugänge bestätigst du beim Speichern."
+        },
         {
           "version": "2.3",
           "buildVersion": "30",
@@ -219,12 +228,12 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.3",
-      "versionDate": "2026-12-20T02:44:57Z",
-      "size": 24544797,
-      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.3/TiviOS.ipa",
-      "buildVersion": "30",
-      "versionDescription": "- Der Kinomodus hat jetzt wärmere Schwarztöne, dezente Goldakzente und sanfte Farbverläufe passend zum Cover.\n- Im Player blenden sich die Tasten sanft aus, bei Pause nach fünf Sekunden. Der grüne Streifen am Bildrand wurde behoben.\n- Der TV-Guide prüft aktuelle Sendungen häufiger und wechselt den Titel zum geplanten Sendungsbeginn.\n- Änderungen an Favoriten, Merkliste und Erinnerungen kannst du direkt rückgängig machen.\n- Am Folgenende siehst du die nächste Episode mit Vorschau. Auch Titel ohne Cover haben jetzt ein eigenes Bild."
+      "version": "2.4",
+      "versionDate": "2026-12-21T01:49:01Z",
+      "size": 24639704,
+      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.4/TiviOS.ipa",
+      "buildVersion": "31",
+      "versionDescription": "- „TV für dich“ findest du jetzt nur noch auf der Startseite. So bleibt Live TV übersichtlicher.\n- Mit „Jetzt“ springst du im TV-Programm zur laufenden Sendung und siehst ihren Fortschritt.\n- Der Player speichert deine Position im Hintergrund.\n- Die Online-Suche nach fehlenden Covern lässt sich unter „Speicher & Verlauf“ ausschalten.\n- Mit VoiceOver oder Schaltersteuerung hast du 30 Sekunden, um den nächsten Folgenstart abzubrechen.\n- HTTP-Anbieter bleiben nutzbar. Neue oder geänderte HTTP-Zugänge bestätigst du beim Speichern."
     },
     {
       "name": "AI Fitness Coach",
