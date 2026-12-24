@@ -8,9 +8,18 @@
       "name": "TiviOS",
       "bundleIdentifier": "com.zahid.TiviOS",
       "developerName": "Zahid",
-      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.4/AppIcon.png",
+      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.5/AppIcon.png",
       "localizedDescription": "Die iPhone-Version von TiviMac.",
       "versions": [
+        {
+          "version": "2.5",
+          "buildVersion": "32",
+          "date": "2026-12-24T00:07:26Z",
+          "size": 24988110,
+          "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.5/TiviOS.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "- Live TV ist übersichtlicher. Du siehst jetzt Vorschaubilder, Restzeiten und die nächste Sendung auf einen Blick.\n- Filtere nach Sport, Filmen, Serien oder Nachrichten. Die Suche findet auch Teams und Filme aus deiner Mediathek.\n- Vergrößere das TV-Programm mit zwei Fingern und schau beim Stöbern im Mini-Player weiter.\n- Dezente Animationen und spürbare Rückmeldungen sind in der ganzen App einheitlicher.\n- In den Einstellungen kannst du den Cache prüfen und leeren sowie die installierte Version kopieren."
+        },
         {
           "version": "2.4",
           "buildVersion": "31",
@@ -228,12 +237,12 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.4",
-      "versionDate": "2026-12-21T01:49:01Z",
-      "size": 24639704,
-      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.4/TiviOS.ipa",
-      "buildVersion": "31",
-      "versionDescription": "- „TV für dich“ findest du jetzt nur noch auf der Startseite. So bleibt Live TV übersichtlicher.\n- Mit „Jetzt“ springst du im TV-Programm zur laufenden Sendung und siehst ihren Fortschritt.\n- Der Player speichert deine Position im Hintergrund.\n- Die Online-Suche nach fehlenden Covern lässt sich unter „Speicher & Verlauf“ ausschalten.\n- Mit VoiceOver oder Schaltersteuerung hast du 30 Sekunden, um den nächsten Folgenstart abzubrechen.\n- HTTP-Anbieter bleiben nutzbar. Neue oder geänderte HTTP-Zugänge bestätigst du beim Speichern."
+      "version": "2.5",
+      "versionDate": "2026-12-24T00:07:26Z",
+      "size": 24988110,
+      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.5/TiviOS.ipa",
+      "buildVersion": "32",
+      "versionDescription": "- Live TV ist übersichtlicher. Du siehst jetzt Vorschaubilder, Restzeiten und die nächste Sendung auf einen Blick.\n- Filtere nach Sport, Filmen, Serien oder Nachrichten. Die Suche findet auch Teams und Filme aus deiner Mediathek.\n- Vergrößere das TV-Programm mit zwei Fingern und schau beim Stöbern im Mini-Player weiter.\n- Dezente Animationen und spürbare Rückmeldungen sind in der ganzen App einheitlicher.\n- In den Einstellungen kannst du den Cache prüfen und leeren sowie die installierte Version kopieren."
     },
     {
       "name": "AI Fitness Coach",
