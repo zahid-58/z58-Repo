@@ -8,9 +8,18 @@
       "name": "TiviOS",
       "bundleIdentifier": "com.zahid.TiviOS",
       "developerName": "Zahid",
-      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.5/AppIcon.png",
+      "iconURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.6/AppIcon.png",
       "localizedDescription": "Die iPhone-Version von TiviMac.",
       "versions": [
+        {
+          "version": "2.6",
+          "buildVersion": "33",
+          "date": "2026-12-25T00:25:34Z",
+          "size": 25041851,
+          "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.6/TiviOS.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "- In Live TV findest du deine Sender jetzt nach Ländern und Gruppen in der Reihenfolge deines Anbieters. Über „Alle Sender“ siehst du die ganze Auswahl.\n- Nach dem Schließen des Live-Players reagieren Senderliste und Tabs wieder auf Berührungen.\n- Der Programmführer berücksichtigt geänderte Sendezeiten zuverlässiger."
+        },
         {
           "version": "2.5",
           "buildVersion": "32",
@@ -237,12 +246,12 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.5",
-      "versionDate": "2026-12-24T00:07:26Z",
-      "size": 24988110,
-      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.5/TiviOS.ipa",
-      "buildVersion": "32",
-      "versionDescription": "- Live TV ist übersichtlicher. Du siehst jetzt Vorschaubilder, Restzeiten und die nächste Sendung auf einen Blick.\n- Filtere nach Sport, Filmen, Serien oder Nachrichten. Die Suche findet auch Teams und Filme aus deiner Mediathek.\n- Vergrößere das TV-Programm mit zwei Fingern und schau beim Stöbern im Mini-Player weiter.\n- Dezente Animationen und spürbare Rückmeldungen sind in der ganzen App einheitlicher.\n- In den Einstellungen kannst du den Cache prüfen und leeren sowie die installierte Version kopieren."
+      "version": "2.6",
+      "versionDate": "2026-12-25T00:25:34Z",
+      "size": 25041851,
+      "downloadURL": "https://github.com/zahid-58/z58-Repo/releases/download/v2.6/TiviOS.ipa",
+      "buildVersion": "33",
+      "versionDescription": "- In Live TV findest du deine Sender jetzt nach Ländern und Gruppen in der Reihenfolge deines Anbieters. Über „Alle Sender“ siehst du die ganze Auswahl.\n- Nach dem Schließen des Live-Players reagieren Senderliste und Tabs wieder auf Berührungen.\n- Der Programmführer berücksichtigt geänderte Sendezeiten zuverlässiger."
     },
     {
       "name": "AI Fitness Coach",
